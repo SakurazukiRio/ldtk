@@ -1,21 +1,21 @@
 <h2>
 	<div class="icon project"></div>
-	Project settings
+	项目设置
 </h2>
 
 <div class="buttons">
-	<button class="save" title="Save project" keys="CTRL+S"> <span class="icon save"></span> Save project</button>
-	<button class="saveAs" title="Save project to a different file" keys="CTRL+SHIFT+S"> <span class="icon saveAs"></span> Save as...</button>
-	<button class="rename" title="Renaming should only happen from inside the app as various internal file paths will also need to be updated accordingly."> <span class="icon rename"></span> Rename project</button>
-	<button class="locate gray small" title="Locate project file"><span class="icon locate"></span> </button>
+	<button class="save" title="保存项目" keys="CTRL+S"> <span class="icon save"></span> 保存项目</button>
+	<button class="saveAs" title="保存到其他文件" keys="CTRL+SHIFT+S"> <span class="icon saveAs"></span> 另存为...</button>
+	<button class="rename" title="重命名应该只在应用内进行，因为各种内部文件路径也需要同步更新哦~"> <span class="icon rename"></span> 重命名项目</button>
+	<button class="locate gray small" title="定位项目文件"><span class="icon locate"></span> </button>
 </div>
 
 <dl class="form projectForm">
 
-	<dt class="full"> <h3>Extra files</h3> </dt>
+	<dt class="full"> <h3>额外文件</h3> </dt>
 
 	<dt>
-		<label for="minify">Super simple export ❤</label>
+		<label for="minify">超简单导出 ❤</label>
 		<info tip="bottom">
 			Enable this to export your level data in a secondary super simple format, ideal for quick integration in ANY existing engine.
 			You will get:
@@ -32,7 +32,7 @@
 	</dd>
 
 	<dt>
-		<label for="externalLevels">Save levels to separate files</label>
+		<label for="externalLevels">分离保存关卡文件</label>
 		<info>
 			Enable this to separate the main project file (containing settings, definitions etc.) from the level files (one file per level, stored in a sub-folder).
 			Saving times are also faster with separate levels enabled because unmodified data is cached and not re-wrote.
@@ -44,7 +44,7 @@
 	</dd>
 
 	<dt class="notSimplified">
-		<label for="png">Export as PNG</label>
+		<label for="png">导出为 PNG</label>
 		<info>This option allows you to export 'flattened' PNG screenshots of the levels in addition to the JSON data, every time you save the project.</info>
 	</dt>
 	<dd class="imageExportMode notSimplified">
@@ -54,20 +54,20 @@
 	</dd>
 
 	<dt class="imageExportOnly notSimplified">
-		Also export level backgrounds
+		同时导出关卡背景
 		<info>Enable this to export PNGs that will include the level background color or image.</info>
 	</dt>
 	<dd class="imageExportOnly notSimplified">
 		<input type="checkbox" name="exportLevelBg" id="exportLevelBg"/>
 	</dd>
 
-	<dt class="imageExportOnly notSimplified">PNG file names</dt>
+	<dt class="imageExportOnly notSimplified">PNG 文件名</dt>
 	<dd class="imageExportOnly notSimplified">
 		<div class="pngPatternEditor"></div>
 	</dd>
 
 	<dt>
-		<label for="tiled">Export Tiled TMX</label>
+		<label for="tiled">导出 Tiled TMX</label>
 		<info>
 			Enable this to create Tiled TMX files (one per level) in a sub folder, every time you save your project.
 			Warning: this Tiled export is made for quick integration with game frameworks that don't support LDtk yet, but it comes with some limitations!
@@ -83,7 +83,7 @@
 
 
 
-	<dt class="full"> <h3>Project settings</h3> </dt>
+	<dt class="full"> <h3>项目设置</h3> </dt>
 
 	<dt>
 		<label for="useAppExtension">Use .::ext:: extension</label>
@@ -98,7 +98,7 @@
 	</dd>
 
 	<dt>
-		<label for="backup">Backup on save</label>
+		<label for="backup">保存时备份</label>
 		<info>
 			Everytime you save your project, an extra backup copy will be created in a subfolder.
 			Backups will obviously increase saving time and disk usage, but that's not a reason for not using them ;)
@@ -108,15 +108,15 @@
 	<dd>
 		<input type="checkbox" id="backup" />
 		<button class="curBackupPath gray">?</button>
-		<button class="resetBackupPath gray" title="Reset destination folder to default"> <span class="icon reset"></span> </button>
+		<button class="resetBackupPath gray" title="重置目标文件夹为默认"> <span class="icon reset"></span> </button>
 		<div class="locate"></div>
-		<span>Max backup files: </span>
+		<span>最大备份文件数: </span>
 		<input type="text" id="backupCount"/>
-		<warning class="backupRecommend">It's recommended to enable backups for large or important projects.</warning>
+		<warning class="backupRecommend">建议为大型或重要项目启用备份哦~</warning>
 	</dd>
 
 	<dt>
-		<label for="minify">Minify JSON</label>
+		<label for="minify">压缩 JSON</label>
 		<info>
 			Enable this to save project JSON file without any "pretty" formatting (ie. white spaces and indentation).
 			This is NOT necessarily recommended if your project is stored on a versioning system (git, svn etc.) because this could cause issues with diffs and merging operations.
@@ -128,7 +128,7 @@
 	</dd>
 
 	<dt>
-		<label for="png">Identifers format convention</label>
+		<label for="png">标识符格式规范</label>
 		<info>This option allows to customize the constraints on "identifiers" format. It's recommended to keep the default "First letter uppercased" format, unless you know what you're doing.</info>
 	</dt>
 	<dd>
@@ -138,9 +138,9 @@
 
 
 
-	<dt class="full"><h3>User custom commands</h3></dt>
+	<dt class="full"><h3>用户自定义命令</h3></dt>
 	<dt>
-		<label>Custom commands</label>
+		<label>自定义命令</label>
 		<info>
 			A list of custom commands that will be executed by LDtk in various situations.
 			The working directory for all these commands is the project directory.
@@ -148,8 +148,8 @@
 		</info>
 	</dt>
 	<dd class="customCommands">
-		<div class="trusted">This project is allowed to run user commands on your computer. <a>Remove authorization</a></div>
-		<div class="untrusted">This project is NOT allowed to run user commands on your computer. <a>Unblock it</a></div>
+		<div class="trusted">此项目被允许在你的电脑上运行用户命令。 <a>移除授权</a></div>
+		<div class="untrusted">此项目不被允许在你的电脑上运行用户命令。 <a>解除限制</a></div>
 		<ul></ul>
 		<xml id="customCommand">
 			<select class="when"></select>
@@ -161,10 +161,10 @@
 
 
 
-	<dt class="full"> <h3>Workspace settings</h3> </dt>
+	<dt class="full"> <h3>工作区设置</h3> </dt>
 
 	<dt>
-		<label for="defaultGridSize">Default layer grid</label>
+		<label for="defaultGridSize">默认图层网格</label>
 		<info>Set the default grid size when creating new layers in this project.</info>
 	</dt>
 	<dd>
@@ -173,7 +173,7 @@
 	</dd>
 
 	<dt>
-		<label>Default entity size</label>
+		<label>默认实体尺寸</label>
 		<info>Set the default width/height when creating new entities in this project.</info>
 	</dt>
 	<dd>
@@ -184,7 +184,7 @@
 	</dd>
 
 	<dt>
-		<label for="levelName">Default level identifiers</label>
+		<label for="levelName">默认关卡标识符</label>
 		<info>
 			You can customize the default naming convention for all level identifiers.
 			Note that level identifiers must be UNIQUE and as such, an extra auto-increment might be added to levels sharing getting the same name, to avoid collisions.
@@ -196,7 +196,7 @@
 	</dd>
 
 	<dt>
-		<label for="bgColor">Workspace background color</label>
+		<label for="bgColor">工作区背景色</label>
 		<info>Base background color of the project workspace</info>
 	</dt>
 	<dd>
@@ -204,7 +204,7 @@
 	</dd>
 
 	<dt>
-		<label for="defaultLevelbgColor">Default level bg color</label>
+		<label for="defaultLevelbgColor">默认关卡背景色</label>
 		<info>Default background color of all levels.</info>
 	</dt>
 	<dd>
@@ -212,7 +212,7 @@
 	</dd>
 
 	<dt>
-		<label>Default pivot point for new entities</label>
+		<label>新实体的默认锚点</label>
 		<info>
 			Default entity pivot point position for all entities.
 			See the Entity panel for more information about the pivot point.
@@ -225,13 +225,13 @@
 </dl>
 
 
-<div class="collapser">Advanced project settings</div>
+<div class="collapser">高级项目设置</div>
 
 <dl class="form advanced">
 
 	<dt class="full">
 		<div class="help">
-			Advanced options are not recommended for most users as they might break compatibility with older game APIs. Please make sure you know what you're doing before using any of them!
+			高级选项不推荐大多数用户使用，因为它们可能破坏与旧版游戏 API 的兼容性。请确保你知道自己在做什么再使用哦~
 		</div>
 	</dt>
 
@@ -240,7 +240,7 @@
 	</dt>
 
 	<dt class="sample">
-		Tutorial description
+		教程描述
 		<info>
 			This optional description is displayed in a permanent banner on top of LDtk while this project is open.
 			It is mainly used in LDtk sample maps to provide extra explanations of provided examples.

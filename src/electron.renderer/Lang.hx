@@ -14,7 +14,7 @@ class Lang {
 
 	// Misc
 	static var _initDone = false;
-	static var DEFAULT = "en";
+	static var DEFAULT = "zh";
 	public static var CUR = "??";
 	public static var t : GetText;
 

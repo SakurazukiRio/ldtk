@@ -1,28 +1,28 @@
 <h2>
 	<span class="icon world"></span>
-	World
+	世界
 </h2>
 
 <div class="scroller">
 	<div class="worldBar buttons">
 		<select></select>
-		<button class="create small" title="Create a new world"> <span class="icon add"></span> </button>
-		<button class="delete red small" title="Delete current world"> <span class="icon delete"></span> </button>
+		<button class="create small" title="创建新世界"> <span class="icon add"></span> </button>
+		<button class="delete red small" title="删除当前世界"> <span class="icon delete"></span> </button>
 	</div>
 
 	<div class="levelBar buttons">
-		<button class="create"> <span class="icon add"></span> Create a new level</button>
-		<button class="duplicate small" title="Duplicate current level"> <span class="icon copy"></span> </button>
-		<button class="delete red small" title="Delete current level"> <span class="icon delete"></span> </button>
+		<button class="create"> <span class="icon add"></span> 创建新关卡</button>
+		<button class="duplicate small" title="复制当前关卡"> <span class="icon copy"></span> </button>
+		<button class="delete red small" title="删除当前关卡"> <span class="icon delete"></span> </button>
 	</div>
 
 
 	<div class="worldSettings">
-		<div class="collapser" default="open" id="worldPanel_world" default="open">World settings: "<span class="curWorldId"></span>"</div>
+		<div class="collapser" default="open" id="worldPanel_world" default="open">世界设置: "<span class="curWorldId"></span>"</div>
 		<dl class="form">
 			<dt>
 				<label for="worldIid">IID</label>
-				<info>The IID (stands for Instance IDentifier) is a unique string identifier associated with this World.</info>
+				<info>IID（实例标识符）是与这个世界关联的唯一字符串标识符哦~</info>
 			</dt>
 			<dd>
 				<input type="text" id="worldIid" readonly="readonly"/>
@@ -30,25 +30,25 @@
 			</dd>
 
 			<dt>
-				<label for="worldId">World identifier</label>
+				<label for="worldId">世界标识符</label>
 				<info class="identifier"></info>
 			</dt>
 			<dd>
 				<input type="text" id="worldId"/>
 			</dd>
 			<dt>
-				<label for="color">World layout</label>
-				<info>
-					This setting will affect how all levels are be positioned in the world space.
-				</info>
+				<label for="color">世界布局</label>
+<info>
+				这个设置会影响所有关卡在世界空间中的定位方式哦~
+			</info>
 			</dt>
 			<dd>
 				<select name="worldLayout"></select>
 			</dd>
 
 			<dt class="GridVania">
-				<label for="worldGridWidth">Gridvania grid size</label>
-				<info>Size in pixels of the large grid that will contain levels. This grid will constraint levels position and their size.</info>
+				<label for="worldGridWidth">网格世界网格尺寸</label>
+				<info>包含关卡的大网格的像素尺寸。这个网格会约束关卡的位置和大小哦~</info>
 			</dt>
 			<dd class="GridVania">
 				<input type="text" id="worldGridWidth" name="worldGridWidth" class="small"/> <span>x</span>
@@ -56,8 +56,8 @@
 			</dd>
 
 			<dt>
-				<label for="defaultLevelWidth">Default "new level" size</label>
-				<info>Default level width and height in pixels for all future levels.</info>
+				<label for="defaultLevelWidth">默认"新关卡"尺寸</label>
+				<info>所有未来关卡的默认宽度和高度（像素）哦~</info>
 			</dt>
 			<dd>
 				<input type="text" id="defaultLevelWidth" class="small"/> <span>x</span>

@@ -1,8 +1,8 @@
-<h2><span class="icon settings"></span> Application settings</h2>
+<h2><span class="icon settings"></span> 应用设置</h2>
 
 <button class="update blue">
 	<span class="icon appUpdate"></span>
-	<strong>A new update is available!</strong>
+	<strong>有新版本可用啦！</strong>
 	<em>Install ::updateVer::</em>
 </button>
 
@@ -12,12 +12,12 @@
 		<dl class="form">
 
 			<dt class="full">
-				<h3>General</h3>
+				<h3>常规</h3>
 			</dt>
 
 			<dt>
-				<label for="openLastProject">Re-open last project</label>
-				<info>If enabled, ::app:: will automatically re-open your last project and select the last level you were in.</info>
+				<label for="openLastProject">重新打开上次的项目</label>
+				<info>启用后，::app:: 会自动重新打开你上次的项目，并选中你上次在的关卡哦~</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="openLastProject" />
@@ -25,74 +25,74 @@
 
 
 			<dt class="full">
-				<h3>Visuals</h3>
+				<h3>视觉</h3>
 			</dt>
 
 			<dt>
-				<label for="appScale">General UI scale</label>
-				<info>This setting will affect the whole User Interface size.</info>
+				<label for="appScale">整体 UI 缩放</label>
+				<info>这个设置会影响整个用户界面的大小哦~</info>
 			</dt>
 			<dd>
 				<select id="appScale"></select>
 			</dd>
 
 			<dt>
-				<label for="fontScale">Level UI scale</label>
-				<info>This setting will only affect the size of texts and icons in the EDITOR VIEW (including entities custom fields and level custom fields).</info>
+				<label for="fontScale">编辑器 UI 缩放</label>
+				<info>这个设置只影响编辑器视图中的文字和图标大小（包括实体自定义字段和关卡自定义字段）哦~</info>
 			</dt>
 			<dd>
 				<select id="fontScale"></select>
 			</dd>
 
 			<dt>
-				<label for="fieldsRender">Entity fields aspect</label>
-				<info>This option controls the visual aspect of custom entity fields in the editor.</info>
+				<label for="fieldsRender">实体字段外观</label>
+				<info>这个选项控制编辑器中自定义实体字段的视觉外观哦~</info>
 			</dt>
 			<dd>
 				<select id="fieldsRender"></select>
 			</dd>
 
 			<dt>
-				<label for="nearbyTilesRenderingDist">"Nearby levels" tiles rendering distance</label>
-				<info>
-					If enabled, the tiles from nearby levels will also be rendered, to help you when painting transitions between maps.
-					Please note that this could have a significant impact on performances for large levels.
-				</info>
+				<label for="nearbyTilesRenderingDist">"邻近关卡"图块渲染距离</label>
+<info>
+				启用后，邻近关卡的图块也会被渲染，方便你在绘制地图过渡时参考呢~
+				请注意，对于大关卡来说，这可能会显著影响性能哦~
+			</info>
 			</dt>
 			<dd>
 				<select id="nearbyTilesRenderingDist"></select>
 			</dd>
 
 			<dt>
-				<label for="singleLayerModeIntensity">Single-layer mode intensity</label>
-				<info>When the "single-layer" mode is enabled, this setting defines the intensity of the fading effect applied to other layers.</info>
+				<label for="singleLayerModeIntensity">单层模式强度</label>
+				<info>当"单层"模式启用时，这个设置定义了其他图层的淡出强度哦~</info>
 			</dt>
 			<dd>
 				<select id="singleLayerModeIntensity"></select>
 			</dd>
 
 			<dt>
-				<label for="startFullScreen">Start in fullscreen mode</label>
-				<info>
-					Set default "Full screen" state when starting ::app::.
-					You may also toggle fullscreen mode at any time using the F11 key.
-				</info>
+				<label for="startFullScreen">启动时全屏</label>
+<info>
+				设置启动 ::app:: 时的默认"全屏"状态。
+				你也可以随时用 F11 键切换全屏模式哦~
+			</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="startFullScreen" />
 			</dd>
 
 			<dt>
-				<label for="colorBlind">Prefer color-blind colors</label>
-				<info>Enable this option to use color-blind friendly colors by default for newly created entities, enums or intGrid values.</info>
+				<label for="colorBlind">优先使用色盲友好颜色</label>
+				<info>启用此选项后，新建的实体、枚举或 IntGrid 值会默认使用色盲友好颜色哦~</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="colorBlind" />
 			</dd>
 
 			<dt>
-				<label for="blurMask">Fade LDtk window when not focused</label>
-				<info>If enabled, the LDtk window will be grayed out when it is not focused.</info>
+				<label for="blurMask">未聚焦时淡出 LDtk 窗口</label>
+				<info>启用后，LDtk 窗口在未聚焦时会变灰哦~</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="blurMask" />
@@ -108,12 +108,12 @@
 		<dl class="form">
 
 			<dt class="full">
-				<h3>Controls</h3>
+				<h3>控制</h3>
 			</dt>
 
 			<dt>
-				<label for="mouseWheelSpeed">Mouse wheel speed</label>
-				<info>This setting affects the zoom in/out speed when using the mouse wheel.</info>
+				<label for="mouseWheelSpeed">鼠标滚轮速度</label>
+				<info>这个设置影响使用鼠标滚轮缩放的速度哦~</info>
 			</dt>
 			<dd>
 				<input type="text" id="mouseWheelSpeed"/>
@@ -121,19 +121,19 @@
 			</dd>
 
 			<dt>
-				<label for="autoSwitchOnZoom">World view with mouse wheel</label>
-				<info>
-					This setting allows to automatically switch to the World view when zooming out from a level.
-					You can then zoom back in to any level to select it.
-				</info>
+				<label for="autoSwitchOnZoom">鼠标滚轮世界视图</label>
+<info>
+				这个设置允许在从关卡缩小时自动切换到世界视图。
+				然后你可以放大到任意关卡来选择它哦~
+			</info>
 			</dt>
 			<dd>
 				<select id="autoSwitchOnZoom"></select>
 			</dd>
 
 			<dt>
-				<label for="navKeys">Navigation keys layout</label>
-				<info>Navigation keys are used to navigate through the palette of values in a layer. For example, in a Tiles layer, you can navigate through the different tiles using these keys.</info>
+				<label for="navKeys">导航键布局</label>
+				<info>导航键用于在图层值面板中导航。例如，在图块图层中，你可以用这些键在不同的图块间导航哦~</info>
 			</dt>
 			<dd>
 				<select id="navKeys"></select>
@@ -141,41 +141,41 @@
 
 
 			<dt class="full">
-				<h3>Advanced options</h3>
+				<h3>高级选项</h3>
 			</dt>
 
 			<dt>
-				<label for="gpu">Try to use best GPU</label>
-				<info>
-					When enabled, ::app:: will always try to use the best GPU available on your system, resulting in better performances.
-					This might use extra battery life.
-				</info>
+				<label for="gpu">尝试使用最佳 GPU</label>
+<info>
+				启用后，::app:: 会始终尝试使用系统上最佳的 GPU，以获得更好的性能。
+				这可能会增加电池消耗哦~
+			</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="gpu"/>
-				<span>(Recommended)</span>
+				<span>(推荐)</span>
 			</dd>
 
 			<dt>
-				<label for="gpu">Auto update</label>
-				<info>
-					When enabled, ::app:: will download and install new updates fully automatically.
-					This is strongly RECOMMENDED as many updates contain important bug fixes and new features.
-					But in some case, like when using an outdated importer for your game engine, you may also prefer to stick to a specific ::app:: version.
-				</info>
+				<label for="gpu">自动更新</label>
+<info>
+				启用后，::app:: 会全自动下载并安装新更新。
+				强烈推荐，因为很多更新包含重要的 Bug 修复和新功能呢~
+				但在某些情况下，比如你使用的是过时的游戏引擎导入器，你可能想固定使用某个 ::app:: 版本。
+			</info>
 			</dt>
 			<dd>
 				<input type="checkbox" id="autoUpdate"/>
-				<span>(Recommended)</span>
-				<span class="unsupported">Only supported on Windows.</span>
+				<span>(推荐)</span>
+				<span class="unsupported">仅支持 Windows。</span>
 			</dd>
 
 			<dt>
-				<label>Log file</label>
-				<info>
-					The LOG file is only useful when reporting bugs. You can attach it to an e-mail or when you create an issue on GitHub site.
-					It doesn't contain any sensitive or personal information, except used file paths.
-				</info>
+				<label>日志文件</label>
+<info>
+				日志文件只在报告 Bug 时有用。你可以把它附在邮件里或在 GitHub 上创建 Issue 时附上。
+				它不包含任何敏感或个人信息，除了使用的文件路径哦~
+			</info>
 			</dt>
 			<dd class="log">
 				<span class="logPath"></span>

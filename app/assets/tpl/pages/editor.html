@@ -1,7 +1,7 @@
 <div id="glCtxLost">
 	<span class="icon ghost red"></span>
-	<p>WebGL context is not available :(</p>
-	<p>Please restart the app.</p>
+	<p>WebGL 不可用 :(</p>
+	<p>请重启应用哦~</p>
 </div>
 
 <ul id="permanentNotifications"></ul>
@@ -10,22 +10,22 @@
 <div id="mainPanel">
 	<div id="mainBar">
 		<div class="buttons panels">
-			<button class="editProject brown" title="Project settings" keys="P"><div class="icon project"></div></button>
-			<button class="world blue" title="World view" keys="~"><div class="icon world"></div></button>
-			<button class="editLevelInstance blue" title="Current level settings" keys="C"><div class="icon level"></div></button>
-			<button class="editLayers" title="Layers" keys="L"><div class="icon layer"></div></button>
-			<button class="editEntities" title="Entities" keys="E"><div class="icon entity"></div></button>
-			<button class="editEnums" title="Enums" keys="U"><div class="icon enum"></div></button>
-			<button class="editTilesets" title="Tilesets" keys="T"><div class="icon tile"></div></button>
-			<button class="showHelp help" title="Help and shortcuts" keys="H"><div class="icon help"></div></button>
-			<button class="settings gray" title="App settings" keys="F12"><div class="icon settings"></div></button>
-			<button class="close gray dark" title="Close project" keys="CTRL+W"><div class="icon exit"></div></button>
+			<button class="editProject brown" title="项目设置" keys="P"><div class="icon project"></div></button>
+			<button class="world blue" title="世界视图" keys="~"><div class="icon world"></div></button>
+			<button class="editLevelInstance blue" title="当前关卡设置" keys="C"><div class="icon level"></div></button>
+			<button class="editLayers" title="图层" keys="L"><div class="icon layer"></div></button>
+			<button class="editEntities" title="实体" keys="E"><div class="icon entity"></div></button>
+			<button class="editEnums" title="枚举" keys="U"><div class="icon enum"></div></button>
+			<button class="editTilesets" title="图块集" keys="T"><div class="icon tile"></div></button>
+			<button class="showHelp help" title="帮助和快捷键" keys="H"><div class="icon help"></div></button>
+			<button class="settings gray" title="应用设置" keys="F12"><div class="icon settings"></div></button>
+			<button class="close gray dark" title="关闭项目" keys="CTRL+W"><div class="icon exit"></div></button>
 		</div>
 	</div>
 
 	<ul id="layers" class="niceList"></ul>
 
-	<div id="guide">some useful tips</div>
+	<div id="guide">一些实用小贴士呢~</div>
 	<div class="optionsWrapper">
 		<div id="toolOptions"></div>
 		<div id="paletteOptions"></div>
@@ -36,47 +36,47 @@
 
 <div id="editingOptions">
 
-	<div class="title visuals">Visuals</div>
+	<div class="title visuals">显示</div>
 	<ul class="visuals">
-		<li class="zen" title="**Zen mode** This mode automatically hides the left panel to give more editing space." keys="TAB" tip="right">
+		<li class="zen" title="**禅模式** 这个模式会自动隐藏左侧面板，给你更多编辑空间哦~" keys="TAB" tip="right">
 			<div class="icon zen on"></div>
 			<div class="icon zen off"></div>
 		</li>
 
-		<li class="grid" title="**Grid** Show the layer grid. In supported layer types, hiding the grid will also allow free positioning of elements." keys="G" tip="right">
+		<li class="grid" title="**网格** 显示图层网格。在支持的图层类型中，隐藏网格还可以自由定位元素呢~" keys="G" tip="right">
 			<div class="icon gridOn on"></div>
 			<div class="icon gridOff off"></div>
 		</li>
 
 
-		<li class="showDetails" title="**Show/hide details** When enabled, shows all elements in layers (tiles, entities, intGrid etc.), or only tiles otherwise." keys="CTRL+H" tip="right">
+		<li class="showDetails" title="**显示/隐藏细节** 启用时显示图层中的所有元素（图块、实体、intGrid等），禁用时只显示图块哦~" keys="CTRL+H" tip="right">
 			<div class="icon showDetailsOn on"></div>
 			<div class="icon showDetailsOff off"></div>
 		</li>
 
-		<li class="singleLayerMode" title="**Single layer mode** Enable this to fade all other layers, and focus on active layer only. NOTE: this will also affect the Selection tool (ALT+click)." keys="Shift+A" tip="right">
+		<li class="singleLayerMode" title="**单层模式** 启用后其他图层会变淡，只专注于当前图层。注意：这也会影响选择工具 (ALT+点击) 哦~" keys="Shift+A" tip="right">
 			<div class="icon singleLayer"></div>
 		</li>
 
-		<li class="autoLayerRender" title="**Render auto-layers** Enable or disable the rendering of tiles in all Auto-Layers. If disabled, only the underlying IntGrid values will be displayed." keys="SHIFT+R" tip="right">
+		<li class="autoLayerRender" title="**渲染自动图层** 启用或禁用所有自动图层的图块渲染。禁用后只显示底层的 IntGrid 值哦~" keys="SHIFT+R" tip="right">
 			<div class="icon autoLayer on"></div>
 			<div class="icon autoLayer off"></div>
 		</li>
 
-		<li class="tileEnums" title="**Show/hide enum tags** When enabled, shows a color overlay on tiles that have an Enum tag attached to them (see the Tilesets panel to tag tiles using Enums).\nOnly applies to Tiles layers and Auto-layers." tip="right">
+		<li class="tileEnums" title="**显示/隐藏枚举标签** 启用时，在有枚举标签的图块上显示颜色覆盖（见图块集面板用枚举标记图块）。\n仅适用于图块图层和自动图层哦~" tip="right">
 			<div class="icon enum on"></div>
 			<div class="icon enum off"></div>
 		</li>
 	</ul>
 
-	<div class="title editing">Editing</div>
+	<div class="title editing">编辑</div>
 	<ul class="editing">
-		<li class="emptySpaceSelection" title="**Select empty spaces** If this option is enabled when you select a level area with ALT+SHIFT+click, the selection will also include EMPTY grid cells." keys="Shift+E" tip="right">
+		<li class="emptySpaceSelection" title="**选择空白区域** 启用此选项后，用 ALT+SHIFT+点击选择关卡区域时，选区也会包含空的网格单元哦~" keys="Shift+E" tip="right">
 			<div class="icon emptySpaceOn on"></div>
 			<div class="icon emptySpaceOff off"></div>
 		</li>
 
-		<li class="tileStacking" title="**Tile stacking** Only applies to Tiles layers. If this option is enabled, you will be able to stack multiple tiles in a single grid cell." keys="Shift+T" tip="right">
+		<li class="tileStacking" title="**图块堆叠** 仅适用于图块图层。启用后可以在单个网格单元中堆叠多个图块呢~" keys="Shift+T" tip="right">
 			<div class="icon tile"></div>
 		</li>
 	</ul>
@@ -91,9 +91,9 @@
 
 <div id="worldDepths">
 	<div class="title">
-		World layers
+		世界图层
 		<info class="small" tip="right">
-			World layers are created or removed automatically, as you arrange your levels using the "Change depth" buttons (ie. move level above/beneath).
+			世界图层是在你用"更改深度"按钮（即上移/下移关卡）排列关卡时自动创建或删除的哦~
 		</info>
 	</div>
 	<ul></ul>
@@ -103,7 +103,7 @@
 	<div class="mask"></div>
 	<div class="wrapper">
 		<div class="content">
-			<input type="text" placeholder="Search for worlds, levels, entities etc."/>
+			<input type="text" placeholder="搜索世界、关卡、实体等..."/>
 			<div class="results"></div>
 		</div>
 	</div>
@@ -125,7 +125,7 @@
 	<span class="layerIcon"></span>
 	<span class="name"></span>
 	<span class="actions">
-		<a class="rules" href="#">Rules</a>
+		<a class="rules" href="#">规则</a>
 		<span class="vis"> <span class="icon"></span> </span>
 	</span>
 </xml>
@@ -133,9 +133,9 @@
 <xml id="lastChance">
 	<div class="lastChance">
 		<div class="content">
-			<button>Undo</button>
+			<button>撤销</button>
 			<div class="action"></div>
-			<div class="desc">This change cannot be undone, so this is your last chance. Please make sure you really wanted to do that :)</div>
+			<div class="desc">这个操作无法撤销，所以这是你最后的机会哦。请确认你真的想这样做呀~</div>
 		</div>
 	</div>
 </xml>
