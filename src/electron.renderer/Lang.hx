@@ -28,6 +28,9 @@ class Lang {
 
 		t = new GetText();
 		t.readPo( hxd.Res.load("lang/"+CUR+".po").entry.getBytes() );
+
+		// Set CSS localized strings for pseudo-element content
+		js.Browser.document.documentElement.style.setProperty("--no-custom-field", t._("No custom field"));
 	}
 
 	public static inline function onOff(v:Null<Bool>) {

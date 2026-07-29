@@ -7162,7 +7162,7 @@ canvas#webgl {
 			// }
 		}
 		&:empty::before {
-			content: "No custom field";
+			content: var(--no-custom-field, "没有自定义字段呢~");
 		}
 	}
 
@@ -8508,7 +8508,7 @@ body.sorting ul.collapsedSortTarget {
 			grid-template-columns: auto;
 			background-image: url("../img/stripes.png");
 			&::before {
-				content: "No custom field.";
+				content: var(--no-custom-field, "没有自定义字段呢~。");
 			}
 		}
 	}

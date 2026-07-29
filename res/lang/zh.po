@@ -255,6 +255,15 @@ msgstr "确认"
 msgid "Confirm this action?"
 msgstr "确认要这样做吗~？"
 
+msgid "Contains Entity instances, which are generic objects such as the Player start position or Items to pick up."
+msgstr "包含实体实例，就是一些通用对象，比如玩家起始位置或者可以拾取的道具呢~"
+
+msgid "Contains grids of Integer numbers (ie. 1, 2, 3 etc.). It can be used to mark collisions in your levels or various other informations. It can be also rendered automatically to tiles using dynamic rules."
+msgstr "包含整数网格（比如 1、2、3 等）呢~ 可以用来标记关卡中的碰撞区域或者其他各种信息哦。还可以通过动态规则自动渲染成图块呀~"
+
+msgid "Contains image tiles picked from a Tileset."
+msgstr "包含从图块集中挑选的图像图块哦~"
+
 msgid "Copy"
 msgstr "复制"
 
@@ -455,6 +464,12 @@ msgstr "当前图层设置有错误，规则没法应用呢。现在不能烘焙
 
 msgid "Expected format:\n - One enum per line\n - Each line: \"MyEnumId : value1, value2, value3\""
 msgstr "期望的格式呀：\n - 每行一个枚举\n - 每行格式: \"MyEnumId : value1, value2, value3\""
+
+msgid "Export legacy pre-CSV IntGrid layers data"
+msgstr "导出旧版 pre-CSV IntGrid 图层数据"
+
+msgid "Export old entity table-of-content data"
+msgstr "导出旧版实体目录数据"
 
 msgid "Exporting Tiled..."
 msgstr "正在导出 Tiled..."
@@ -660,6 +675,9 @@ msgstr "把这个关卡移动到~"
 msgid "Moved entities between layers"
 msgstr "实体在图层间移动好啦"
 
+msgid "Multi-worlds support"
+msgstr "多世界支持"
+
 msgid "Multilines"
 msgstr "多行文本"
 
@@ -686,6 +704,9 @@ msgstr "新世界创建好啦"
 
 msgid "No"
 msgstr "不要"
+
+msgid "No custom field"
+msgstr "没有自定义字段呢~"
 
 msgid "No room for a level here! Do you want to pick another location?"
 msgstr "这里放不下关卡啦！要换个位置吗~？"
@@ -773,6 +794,9 @@ msgstr "请稍等一下哦..."
 
 msgid "Point"
 msgstr "坐标点"
+
+msgid "Prefix level file names with their index in array"
+msgstr "给关卡文件名加上数组索引前缀"
 
 msgid "Project command removed"
 msgstr "项目命令删除啦"
@@ -1026,6 +1050,9 @@ msgstr "这个项目还没有枚举呢。得先去枚举面板创建一个哦~"
 msgid "This selection can't be moved around because it contains elements using different grid sizes."
 msgstr "这个选区没法移动呢，因为里面的元素用了不同的网格尺寸呀~"
 
+msgid "This special layer is rendered automatically using dynamic rules and an IntGrid layer as source for its data."
+msgstr "这个特殊图层会使用动态规则和 IntGrid 图层作为数据源来自动渲染呢~"
+
 msgid "This tag is used in other elements!\nDo you want to rename it in ALL other elements as well, or only here?"
 msgstr "这个标签在其他元素里也用了呢！\n要在所有其他元素里都重命名，还是只在这里改呀~？"
 
@@ -1073,6 +1100,9 @@ msgstr "更新规则"
 
 msgid "Updating auto layers..."
 msgstr "正在更新自动图层..."
+
+msgid "Use \"Multilines\" instead of \"String\" for fields in JSON"
+msgstr "在 JSON 中用 \"Multilines\" 代替 \"String\" 字段类型"
 
 msgid "Use assistant (recommended)"
 msgstr "使用助手（推荐哦）"
