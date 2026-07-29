@@ -23,28 +23,24 @@ jobs:
 
     steps:
       # Checkout, install haxe and libs
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - uses: krdlab/setup-haxe@v2
         with:
           haxe-version: ${{ matrix.haxe }}
-
-        # Snapcraft required for ARM build
-      - name: Install Snapcraft
-        uses: samuelmeuli/action-snapcraft@v1
 
       - run: haxe -version
       - run: haxe setup.hxml
       - run: haxelib list
 
       # Node/NPM commands
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: '20'
       - run: cd app && npm install
-      - run: cd app && npm run pack-linux-arm64
+      - run: cd app && npm run pack-prepare && npx electron-builder build --linux AppImage --arm64 --publish never
 
       # Upload
       - uses: actions/upload-artifact@v7
         with:
           name: raspberry-distribution
-          path: app/redist/LDtk**installer.AppImage
+          path: app/redist/LDtk*installer.AppImage

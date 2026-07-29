@@ -23,7 +23,7 @@ jobs:
 
     steps:
       # Checkout code
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
 
       # Install Haxe
       - uses: krdlab/setup-haxe@v2
@@ -43,7 +43,7 @@ jobs:
       - run: haxelib list
 
       # Node/NPM commands
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: '20'
       - run: cd app && npm install
@@ -53,7 +53,7 @@ jobs:
       - run: cd app && npx electron-builder build --win --x64 --publish never
 
       # Upload artifact
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: LDtk-windows-installer
           path: app/redist/LDtk*installer.exe
