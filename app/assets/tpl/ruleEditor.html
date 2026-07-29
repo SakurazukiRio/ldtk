@@ -1,28 +1,28 @@
 <div class="debugInfos"></div>
 
 <div class="help intro">
-	<p>A rule is used to display a specific tile based on the content of an IntGrid layer.</p>
+	<p>规则用于根据 IntGrid 图层的内容显示特定图块。</p>
 	<p>
-		For example, you could create a rule that will display "grass" tiles above every walls.
+		例如，你可以创建一个规则，在每个墙壁上方显示「草」图块。
 	</p>
 	<p>
-		To describe the "context" (ie. where and when your tile should be displayed), you paint a pattern: that's the grid below.
+		要描述「上下文」（即你的图块应该在哪里和什么时候显示），你绘制一个模式：就是下面的网格。
 	</p>
 </div>
 
 <div class="tileSettings">
-	<select name="tileMode" title="**RANDOM** One tile among selected ones will be rendered in matched layer cells\n **RECTANGLE** A rectangle of tiles will be be rendered in matched layer cells"></select>
-	<div class="tileRects" title="**Choose tile(s)** You can hold mouse button to select multiple tiles."></div>
-	<div class="options" title="For rectangle of tiles, you can adjust the PIVOT point of the rendered rectangle."></div>
+	<select name="tileMode" title="**随机** 从选中的图块中随机渲染一个\n **矩形** 在匹配的图层单元格中渲染一个图块矩形"></select>
+	<div class="tileRects" title="**选择图块** 你可以按住鼠标选择多个图块。"></div>
+	<div class="options" title="对于图块矩形，你可以调整渲染矩形的锚点。"></div>
 </div>
 <div class="help">
-	First pick which tile(s) you would like to automatically render. Start with something very simple: a wall block, grass, etc.
+	首先选择你想要自动渲染的图块。从简单的东西开始：墙壁方块、草等。
 </div>
 
 
 
 <div class="pattern">
-	<div class="valuePalette" title="This panel shows all the IntGrid values, as defined in this layer">
+	<div class="valuePalette" title="此面板显示此图层中定义的所有 IntGrid 值">
 		<button class="transparent displayMode"> <span class="icon gridView"></span> </button>
 		<ul class="groups"></ul>
 	</div>
@@ -34,27 +34,27 @@
 </div>
 <div class="help big">
 	<p>
-		The center of this PATTERN is where your TILE(s) will be rendered (). Paint the pattern to describe in which context the tile(s) should be displayed:
+		此模式的中心是你的图块将渲染的位置。绘制模式来描述图块应该在什么上下文中显示：
 	</p>
 	<ul>
-		<li><span class="icon mouseLeft"></span>: paint "This IntGrid value is required" in a cell</li>
-		<li><span class="icon mouseRight"></span>: paint "This IntGrid value should NOT be here".</li>
-		<li><span class="icon mouseMiddle"></span>: clear pattern cell.</li>
-		<li>Use the <strong>Any Value</strong> special value to match "Any IntGrid value" or "No IntGrid value at all"</li>
+		<li><span class="icon mouseLeft"></span>: 在单元格中绘制「此 IntGrid 值是必需的」</li>
+		<li><span class="icon mouseRight"></span>: 绘制「此 IntGrid 值不应该在这里」。</li>
+		<li><span class="icon mouseMiddle"></span>: 清除模式单元格。</li>
+		<li>使用<strong>任意值</strong>特殊值来匹配「任意 IntGrid 值」或「完全没有 IntGrid 值」</li>
 	</ul>
 	<p>
-		For example, if you want to paint "wall blocks" where you have the IntGrid value "1" in your level, you just put the IntGrid value "1" in the center of this pattern.
+		例如，如果你想在关卡中 IntGrid 值为「1」的地方绘制「墙壁方块」，你只需在此模式的中心放入 IntGrid 值「1」。
 	</p>
 	<p>
-		This means: "if any cell in my level contain value 1, paint the given tile(s) there".
+		这意味着：「如果关卡中任何单元格包含值 1，就在那里绘制给定的图块」。
 	</p>
 </div>
 
 
-<button class="guide">Enable help</button>
+<button class="guide">启用帮助</button>
 <div class="explain"></div>
 
 <div class="outOfBounds">
-	<label for="outOfBoundsValue">"Out-of-bounds" policy</label>
-	<select id="outOfBoundsValue" title="This option allows to define which IntGrid value should be returned when this rule inspects cells outside of layer bounds.\nThe default setting prevent rules from working on level edges if they are checking for layer values outside of level bounds."></select>
+	<label for="outOfBoundsValue">「越界」策略</label>
+	<select id="outOfBoundsValue" title="此选项用于定义当此规则检查超出图层边界的单元格时返回哪个 IntGrid 值。\n默认设置会阻止规则在关卡边缘工作，如果它们正在检查关卡边界之外的图层值。"></select>
 </div>

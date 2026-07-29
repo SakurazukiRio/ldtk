@@ -1,9 +1,9 @@
-<div class="help">Modulo values will allow you to limit this rule to every X columns or every Y rows. For example, if X modulo is 3, then the rule will only apply every 3 columns. If the X offset is 1, then the column counting will be offseted by 1.</div>
+<div class="help">取模值允许你将此规则限制为每 X 列或每 Y 行应用一次。例如，如果 X 取模为 3，则规则每 3 列应用一次。如果 X 偏移为 1，则列计数将偏移 1。</div>
 
 <dl class="form">
 	<dt>
-		<label>Checkboard mode</label>
-		<info>Enabling this will alternate the resulting tiles like a checkboard.</info>
+		<label>棋盘模式</label>
+		<info>开启后将以棋盘方式交替渲染结果图块。</info>
 	</dt>
 	<dd>
 		<select class="checker"></select>
@@ -12,17 +12,17 @@
 
 
 <div class="axis x">
-	<label for="xModulo" title="X modulo: only apply the rule every X columns"> X modulo <input type="text" id="xModulo"/> </label>
+	<label for="xModulo" title="X 取模：每 X 列只应用一次规则"> X 取模 <input type="text" id="xModulo"/> </label>
 	+
-	<label for="xOffset" title="Horizontal offset of the X modulo"> Offset <input type="text" id="xOffset"/> </label>
+	<label for="xOffset" title="X 取模的水平偏移"> 偏移 <input type="text" id="xOffset"/> </label>
 </div>
 
 <div class="axis y">
-	<label for="yModulo" title="Y modulo: only apply this rule every Y rows"> Y modulo <input type="text" id="yModulo"/> </label>
+	<label for="yModulo" title="Y 取模：每 Y 行只应用一次规则"> Y 取模 <input type="text" id="yModulo"/> </label>
 	+
-	<label for="yOffset" title="Vertical offset of the Y modulo"> Offset <input type="text" id="yOffset"/> </label>
+	<label for="yOffset" title="Y 取模的垂直偏移"> 偏移 <input type="text" id="yOffset"/> </label>
 </div>
 
-<a href="#" class="reset">Reset</a>
+<a href="#" class="reset">重置</a>
 
 <div class="preview"></div>

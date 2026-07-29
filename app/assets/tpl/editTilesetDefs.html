@@ -1,6 +1,6 @@
 <h2>
 	<div class="icon tile"></div>
-	Project tilesets
+	项目图块集
 </h2>
 
 <div class="mainList">
@@ -12,22 +12,22 @@
 </div>
 
 <div class="help none">
-	Tilesets are large images in which you pick sub-parts to draw them in your levels. They can also be used as icons for some specific elements (like Enums).
+	Tilesets 是大型图片，你可以从中选取子部分来在关卡中绘制。它们也可以用作某些特定元素（如枚举）的图标。
 </div>
 
 <dl class="form">
 	<dt class="notEmbed">
-		<label>Source image</label>
+		<label>源图片</label>
 		<info>
-			This is the tileset "atlas" image which contains all the tiles organized in a grid layout.
-			Supported file formats: Aseprite (recommended), PNG, GIF and JPEG.
+			这是图块集的「图集」图片，包含所有按网格布局排列的图块。
+			支持的文件格式：Aseprite（推荐）、PNG、GIF 和 JPEG。
 		</info>
 	</dt>
 	<dd class="img">
 	</dd>
 
 	<dt class="notEmbed">
-		<label for="name">Identifier</label>
+		<label for="name">标识符</label>
 		<info class="identifier"></info>
 	</dt>
 	<dd>
@@ -35,25 +35,25 @@
 	</dd>
 
 	<dt class="notEmbed">
-		<label for="tilesetGridSize">Tiles layout</label>
+		<label for="tilesetGridSize">图块布局</label>
 		<info>
-			These values describe how tiles are arranged inside the source image.
-			You can check the preview of the tile grid below.
-			Tiles are listed as a grid, from left to right, top to bottom, and their index starts at ZERO.
+			这些值描述了图块在源图片中的排列方式。
+			你可以在下面查看图块网格的预览。
+			图块按网格从左到右、从上到下排列，索引从零开始。
 		</info>
 	</dt>
 	<dd>
 		<input type="text" id="tilesetGridSize" name="tilesetGridSize"/>
-		<span>px tiles, spaced by</span>
-		<input type="text" id="spacing" name="spacing" title="This is the gap (in pixels) between each tile."/>
-		<span>px, with an atlas padding of </span>
-		<input type="text" id="padding" name="padding" title="This is the empty space surrounding the WHOLE image."/>
+		<span>px 图块，间距</span>
+		<input type="text" id="spacing" name="spacing" title="这是每个图块之间的间隙（像素）。"/>
+		<span>px，图集边距 </span>
+		<input type="text" id="padding" name="padding" title="这是整个图片周围的空白区域。"/>
 		<span>px</span>
 	</dd>
 
 	<dt>
-		<label for="tags">Tags</label>
-		<div class="info">Tags are used to freely organize your Enums.</div>
+		<label for="tags">标签</label>
+		<div class="info">标签用于自由组织你的枚举。</div>
 	</dt>
 	<dd>
 		<div id="tags"></div>
@@ -61,13 +61,13 @@
 
 
 	<dt class="notEmbed">
-		<label for="tagsSourceEnumUid">Enum for tile marking</label>
+		<label for="tagsSourceEnumUid">用于标记图块的枚举</label>
 		<info>
-			By linking an Enum to this tileset, you will be able to mark tiles using values from this Enum.
-			For example, you could mark tiles with following informations:
-			- Collision informations (wall block, slope left/right, thin platform etc.)
-			- Special material (water, lava etc.),
-			- Footstep sound (metal, wood etc.)
+			通过将枚举链接到此图块集，你可以使用枚举值来标记图块。
+			例如，你可以用以下信息标记图块：
+			- 碰撞信息（墙壁、左右斜坡、薄平台等）
+			- 特殊材质（水、岩浆等）
+			- 脚步声（金属、木头等）
 		</info>
 	</dt>
 	<dd>
@@ -77,11 +77,11 @@
 	<dd class="embedTileset">
 		<div class="infos"></div>
 		<div class="desc">
-			This tileset is using an embedded image from LDtk and cannot be modified. The tileset was added to your Project because an element (an Entity or an Enum) uses it.
+			此图块集使用的是 LDtk 内嵌图片，无法修改。此图块集被添加到你的项目中是因为某个元素（实体或枚举）使用了它。
 		</div>
 		<div class="license">
-			<strong>LICENSING</strong>: this image is <em>only</em> meant to be used inside LDtk <strong>and cannot be redistributed in any way</strong>.
-			Please contact the author (<span class="author"></span>) if you want to license this image for your own use in your game.
+			<strong>授权</strong>：此图片<em>仅</em>限在 LDtk 内部使用，<strong>不得以任何方式重新分发</strong>。
+			如果你想将此图片用于自己的游戏，请联系作者（<span class="author"></span>）获取授权。
 		</div>
 	</dd>
 </dl>

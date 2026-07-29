@@ -1,49 +1,49 @@
 
-<h2>Auto-layer rules assistant</h2>
+<h2>自动图层规则助手</h2>
 
 <div class="layout">
 	<div class="side">
-		<h3>1. IntGrid values</h3>
+		<h3>1. IntGrid 值</h3>
 
 		<label>
-			<info>This is the IntGrid value that will be used to paint tiles using automated rules.</info>
-			Main IntGrid value
+			<info>这是用于通过自动规则绘制图块的 IntGrid 值。</info>
+			主 IntGrid 值
 		</label>
 		<div class="intGrid main empty">
 			<div class="wrapper">
 				<div class="color"></div>
 				<div class="id">--</div>
 				<div class="name"></div>
-				<div class="noValue">&lt; PICK A VALUE &gt;</div>
+				<div class="noValue">&lt; 选择一个值 &gt;</div>
 			</div>
 		</div>
 
 		<label>
 			<info>
-				If this "outer value" is not defined, the automated rules will check if the "main value" is near something that is not the "main value".
-				If an "outer value" is defined, the rules will check if the "main value" is near the "outer value".
-				Example: "Grass" as the main value, with "Dirt" as the outer value.
+				如果未定义此「外部值」，自动规则将检查「主值」是否靠近非「主值」的内容。
+				如果定义了「外部值」，规则将检查「主值」是否靠近「外部值」。
+				例如：「草」作为主值，「泥土」作为外部值。
 			</info>
-			Outer IntGrid value
+			外部 IntGrid 值
 		</label>
 		<div class="intGrid other empty">
 			<div class="wrapper">
 				<div class="color"></div>
 				<div class="id">--</div>
 				<div class="name"></div>
-				<div class="noValue">&lt; Any other IntGrid value &gt;</div>
+				<div class="noValue">&lt; 任意其他 IntGrid 值 &gt;</div>
 			</div>
 		</div>
 
 
-		<h3>2. Group of rules name</h3>
+		<h3>2. 规则组名称</h3>
 		<input type="text" name="name"/>
 
 
 		<h3>
-			3. Auto-rendered tiles
+			3. 自动渲染图块
 			<info>
-				You don't have to fill all the tiles! The important ones in most scenarios are the ones in the green area.
+				你不需要填满所有图块！在大多数情况下，绿色区域中的图块是最重要的。
 			</info>
 		</h3>
 		<div class="important"></div>
@@ -51,13 +51,13 @@
 
 
 
-		<h3>4. Options</h3>
+		<h3>4. 选项</h3>
 		<dl class="form">
 			<dt>
-				Allow rules to stack
+				允许规则叠加
 				<info>
-					In some cases, multiple distinct rules may apply to a single cell. If this option is enabled, this will allow tiles to stack.
-					This is only relevant if your tiles use transparency. Otherwise, only the topmost pertinent rule for each cell will apply.
+					在某些情况下，多个不同规则可能适用于单个单元格。如果开启此选项，将允许图块叠加。
+					这仅在图块使用透明度时才有意义。否则，每个单元格只应用最顶部的适用规则。
 				</info>
 			</dt>
 			<dd>

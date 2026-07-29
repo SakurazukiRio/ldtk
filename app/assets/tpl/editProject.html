@@ -17,25 +17,25 @@
 	<dt>
 		<label for="minify">超简单导出 ❤</label>
 		<info tip="bottom">
-			Enable this to export your level data in a secondary super simple format, ideal for quick integration in ANY existing engine.
-			You will get:
-			 - one PNG per layer,
-			 - one composite PNG per level,
-			 - a single JSON file per level containing main level infos and entities.
+			开启后会以超简单的格式导出关卡数据，非常适合快速集成到任何现有引擎里哦~
+			你会得到：
+				 - 每个图层一个 PNG，
+				 - 每个关卡一张合成 PNG，
+				 - 每个关卡一个 JSON 文件，包含关卡主要信息和实体数据。
 
 		</info>
 	</dt>
 	<dd class="simplifiedExport">
 		<input type="checkbox" name="simplifiedExport" id="simplifiedExport"/>
 		<div class="locate"></div>
-		<a href="https://ldtk.io/go/simple">Learn more about this format</a>
+		<a href="https://ldtk.io/go/simple">了解更多关于此格式的信息</a>
 	</dd>
 
 	<dt>
 		<label for="externalLevels">分离保存关卡文件</label>
 		<info>
-			Enable this to separate the main project file (containing settings, definitions etc.) from the level files (one file per level, stored in a sub-folder).
-			Saving times are also faster with separate levels enabled because unmodified data is cached and not re-wrote.
+			开启后会将主项目文件（包含设置、定义等）与关卡文件分离（每个关卡一个文件，存放在子文件夹里）。
+			分离保存还能加快保存速度哦，因为未修改的数据会被缓存，不需要重新写入啦~
 		</info>
 	</dt>
 	<dd>
@@ -45,7 +45,7 @@
 
 	<dt class="notSimplified">
 		<label for="png">导出为 PNG</label>
-		<info>This option allows you to export 'flattened' PNG screenshots of the levels in addition to the JSON data, every time you save the project.</info>
+		<info>开启后，每次保存项目时除了 JSON 数据，还会导出关卡的「扁平化」PNG 截图哦~</info>
 	</dt>
 	<dd class="imageExportMode notSimplified">
 		<div class="locate"></div>
@@ -55,7 +55,7 @@
 
 	<dt class="imageExportOnly notSimplified">
 		同时导出关卡背景
-		<info>Enable this to export PNGs that will include the level background color or image.</info>
+		<info>开启后导出的 PNG 会包含关卡的背景色或背景图片~</info>
 	</dt>
 	<dd class="imageExportOnly notSimplified">
 		<input type="checkbox" name="exportLevelBg" id="exportLevelBg"/>
@@ -69,15 +69,15 @@
 	<dt>
 		<label for="tiled">导出 Tiled TMX</label>
 		<info>
-			Enable this to create Tiled TMX files (one per level) in a sub folder, every time you save your project.
-			Warning: this Tiled export is made for quick integration with game frameworks that don't support LDtk yet, but it comes with some limitations!
-			See the link for more info.
+			开启后，每次保存项目时会在子文件夹中创建 Tiled TMX 文件（每个关卡一个）。
+			注意：这个 Tiled 导出是为了方便还不支持 LDtk 的游戏框架快速集成用的，但有一些限制哦！
+			点击链接查看详细信息~
 		</info>
 	</dt>
 	<dd>
 		<input type="checkbox" id="tiled"/>
 		<div class="locate"></div>
-		<a href="https://ldtk.io/go/tiled">Learn more about Tiled export limitations</a>
+		<a href="https://ldtk.io/go/tiled">了解 Tiled 导出的限制</a>
 	</dd>
 
 
@@ -86,23 +86,23 @@
 	<dt class="full"> <h3>项目设置</h3> </dt>
 
 	<dt>
-		<label for="useAppExtension">Use .::ext:: extension</label>
+		<label for="useAppExtension">使用 .::ext:: 扩展名</label>
 		<info>
-			If checked, the project file will use the official extension ".::ext::" instead of the standard ".json".
-			This setting is recommended for proper file identification and association on your system.
+			勾选后，项目文件会使用官方扩展名 ".::ext::" 而不是标准的 ".json"。
+			推荐开启这个设置，这样系统就能正确识别和关联文件啦~
 		</info>
 	</dt>
 	<dd>
 		<input type="checkbox" name="useAppExtension" id="useAppExtension"/>
-		<span>(recommended)</span>
+		<span>（推荐~）</span>
 	</dd>
 
 	<dt>
 		<label for="backup">保存时备份</label>
 		<info>
-			Everytime you save your project, an extra backup copy will be created in a subfolder.
-			Backups will obviously increase saving time and disk usage, but that's not a reason for not using them ;)
-			Note: in case of a crash, a special backup will be created, even if this setting is disabled.
+			每次保存项目时，都会在子文件夹中创建一个额外的备份副本。
+			备份当然会增加保存时间和磁盘占用，但这不是不用备份的理由哦 ;)
+			注意：万一崩溃了，即使没开启这个设置，也会自动创建一个特殊备份~
 		</info>
 	</dt>
 	<dd>
@@ -118,9 +118,9 @@
 	<dt>
 		<label for="minify">压缩 JSON</label>
 		<info>
-			Enable this to save project JSON file without any "pretty" formatting (ie. white spaces and indentation).
-			This is NOT necessarily recommended if your project is stored on a versioning system (git, svn etc.) because this could cause issues with diffs and merging operations.
-			Only use this option if you really need to reduce the project files size.
+			开启后会保存不含任何「美化」格式（即空格和缩进）的 JSON 文件。
+			如果你的项目使用了版本控制系统（git、svn 等），不太推荐开启哦，因为可能会导致 diff 和合并操作出现问题。
+			只有在你确实需要减小项目文件大小时才使用这个选项~
 		</info>
 	</dt>
 	<dd>
@@ -129,7 +129,7 @@
 
 	<dt>
 		<label for="png">标识符格式规范</label>
-		<info>This option allows to customize the constraints on "identifiers" format. It's recommended to keep the default "First letter uppercased" format, unless you know what you're doing.</info>
+		<info>这个选项可以自定义「标识符」格式的约束。推荐保持默认的「首字母大写」格式，除非你清楚自己在做什么哦~</info>
 	</dt>
 	<dd>
 		<select id="identifierStyle"></select>
@@ -142,9 +142,9 @@
 	<dt>
 		<label>自定义命令</label>
 		<info>
-			A list of custom commands that will be executed by LDtk in various situations.
-			The working directory for all these commands is the project directory.
-			If multiple commands are to be ran at a given moment (eg. before saving), they will be executed in order of appearance here.
+			一系列自定义命令，LDtk 会在各种情况下执行它们。
+			所有命令的工作目录都是项目目录。
+			如果某个时刻需要执行多个命令（比如保存前），它们会按照这里的排列顺序依次执行哦~
 		</info>
 	</dt>
 	<dd class="customCommands">
@@ -165,7 +165,7 @@
 
 	<dt>
 		<label for="defaultGridSize">默认图层网格</label>
-		<info>Set the default grid size when creating new layers in this project.</info>
+		<info>设置在此项目中创建新图层时的默认网格大小~</info>
 	</dt>
 	<dd>
 		<input type="text" name="defaultGridSize" id="defaultGridSize" class="small"/>
@@ -174,7 +174,7 @@
 
 	<dt>
 		<label>默认实体尺寸</label>
-		<info>Set the default width/height when creating new entities in this project.</info>
+		<info>设置在此项目中创建新实体时的默认宽高~</info>
 	</dt>
 	<dd>
 		<input type="text" name="defaultEntityWidth" class="small"/>
@@ -186,9 +186,9 @@
 	<dt>
 		<label for="levelName">默认关卡标识符</label>
 		<info>
-			You can customize the default naming convention for all level identifiers.
-			Note that level identifiers must be UNIQUE and as such, an extra auto-increment might be added to levels sharing getting the same name, to avoid collisions.
-			Also, remember the identifiers should only contain letters, numbers, "-" and "_".
+			你可以自定义所有关卡标识符的默认命名规则。
+			注意关卡标识符必须是唯一的，所以如果出现重名，会自动加上递增序号来避免冲突哦~
+			另外，标识符只能包含字母、数字、"-" 和 "_"。
 		</info>
 	</dt>
 	<dd>
@@ -197,7 +197,7 @@
 
 	<dt>
 		<label for="bgColor">工作区背景色</label>
-		<info>Base background color of the project workspace</info>
+		<info>项目工作区的基础背景色~</info>
 	</dt>
 	<dd>
 		<input type="color" name="bgColor" id="bgColor"/>
@@ -205,7 +205,7 @@
 
 	<dt>
 		<label for="defaultLevelbgColor">默认关卡背景色</label>
-		<info>Default background color of all levels.</info>
+		<info>所有关卡的默认背景色~</info>
 	</dt>
 	<dd>
 		<input type="color" name="defaultLevelbgColor" id="defaultLevelbgColor"/>
@@ -214,8 +214,8 @@
 	<dt>
 		<label>新实体的默认锚点</label>
 		<info>
-			Default entity pivot point position for all entities.
-			See the Entity panel for more information about the pivot point.
+			所有实体的默认锚点位置。
+			查看实体面板了解更多关于锚点的信息~
 		</info>
 	</dt>
 	<dd>
@@ -242,8 +242,8 @@
 	<dt class="sample">
 		教程描述
 		<info>
-			This optional description is displayed in a permanent banner on top of LDtk while this project is open.
-			It is mainly used in LDtk sample maps to provide extra explanations of provided examples.
+			这个可选的描述会在打开此项目时一直显示在 LDtk 顶部的横幅上。
+			主要用于 LDtk 示例地图，为提供的示例提供额外说明~
 		</info>
 	</dt>
 	<dd class="sample">
