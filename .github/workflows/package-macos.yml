@@ -4,9 +4,12 @@ on:
   push:
     branches:
       - master
+      - rika
   pull_request:
     branches:
       - master
+      - rika
+  workflow_dispatch:
 
 jobs:
   build:

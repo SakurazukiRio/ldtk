@@ -5,10 +5,13 @@ on:
     branches:
       - master
       - dev*
+      - rika
   pull_request:
     branches:
       - master
       - dev*
+      - rika
+  workflow_dispatch:
 
 jobs:
   build:
